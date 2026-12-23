@@ -1,0 +1,82 @@
+import type { TopicDefinition } from "../types";
+
+export const CURATED_TOPICS: TopicDefinition[] = [
+  {
+    id: "math-calculus",
+    name: "Mathematics & Calculus",
+    category: "STEM",
+    description: "Limits, derivatives, integrals, linear algebra, and probability reasoning.",
+    subtopics: ["Derivatives & Chain Rule", "Probability", "Linear Algebra", "Integrals"],
+    defaultDifficulty: 2,
+    image: "/src/assets/images/subject_stem_1798015275291.jpg",
+    imageAlt: "Minimalist geometric polyhedra and drafting compass on light grid paper",
+    featured: true,
+  },
+  {
+    id: "computer-science",
+    name: "Computer Science",
+    category: "Computing",
+    description: "Data structures, algorithms, system design, networks, and complexity.",
+    subtopics: ["Algorithms & Big-O", "Trees & Graphs", "Operating Systems", "SQL & Indexing"],
+    defaultDifficulty: 3,
+    image: "/src/assets/images/subject_computing_1798015275642.jpg",
+    imageAlt: "Folded white paper architectural node structure beside a slate stylus and graph notebook",
+    featured: true,
+  },
+  {
+    id: "world-history",
+    name: "World History & Civics",
+    category: "Humanities",
+    description: "Major historical turning points, governance systems, and primary-source analysis.",
+    subtopics: ["Scientific Revolution", "Industrial Era", "Constitutional Design", "Global Trade"],
+    defaultDifficulty: 2,
+    image: "/src/assets/images/subject_humanities_1798015275047.jpg",
+    imageAlt: "Stack of pale slate and navy linen-bound books beside reading glasses on a light desk",
+    featured: true,
+  },
+  {
+    id: "cell-biology",
+    name: "Cell Biology & Genetics",
+    category: "Sciences",
+    description: "Cellular respiration, DNA replication, gene expression, and immunology.",
+    subtopics: ["Cellular Respiration", "DNA & RNA", "Mitosis & Meiosis", "Cell Signaling"],
+    defaultDifficulty: 2,
+  },
+  {
+    id: "economics",
+    name: "Micro & Macroeconomics",
+    category: "Social Science",
+    description: "Elasticity, market structures, monetary policy, and trade dynamics.",
+    subtopics: ["Supply & Elasticity", "Monetary Policy", "Game Theory", "Inflation & GDP"],
+    defaultDifficulty: 2,
+  },
+  {
+    id: "physics",
+    name: "Classical & Modern Physics",
+    category: "STEM",
+    description: "Kinematics, thermodynamics, electromagnetism, and wave behavior.",
+    subtopics: ["Newtonian Mechanics", "Thermodynamics", "Electric Circuits", "Optics & Waves"],
+    defaultDifficulty: 3,
+  },
+  {
+    id: "psychology",
+    name: "Cognitive Psychology",
+    category: "Social Science",
+    description: "Memory formation, decision biases, learning theory, and perception.",
+    subtopics: ["Memory Systems", "Cognitive Biases", "Conditioning", "Attention"],
+    defaultDifficulty: 2,
+  },
+  {
+    id: "literature",
+    name: "Writing & Rhetoric",
+    category: "Humanities",
+    description: "Argumentation, logical fallacies, prose craft, and literary analysis.",
+    subtopics: ["Logical Fallacies", "Thesis & Evidence", "Rhetorical Devices", "Clarity & Style"],
+    defaultDifficulty: 2,
+  },
+];
+
+export const HERO_IMAGE = {
+  src: "/src/assets/images/hero_study_desk_1798015274869.jpg",
+  alt: "Sunlit modern study desk with open cream notebook, navy books, aluminum pen, and slate mug",
+};
